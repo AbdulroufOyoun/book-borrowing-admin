@@ -28,8 +28,8 @@ npm -v
 1. **استنساخ المستودع** (بعد رفعه على GitHub):
 
 ```bash
-git clone https://github.com/<YOUR_USER>/<REPO_NAME>.git
-cd <REPO_NAME>
+git clone https://github.com/AbdulroufOyoun/book-borrowing-admin.git
+cd book-borrowing-admin
 ```
 
 2. **تثبيت الاعتماديات**:

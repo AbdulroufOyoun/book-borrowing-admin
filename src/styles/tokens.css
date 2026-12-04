@@ -1,0 +1,41 @@
+/* Figma Admin — Book Borrowing App (node 1:5) */
+:root {
+  --color-primary: #006d44;
+  --color-primary-hover: #005a38;
+  --color-primary-soft: rgba(0, 109, 68, 0.12);
+  --color-accent: #f59e0b;
+  --color-accent-soft: rgba(245, 158, 11, 0.15);
+
+  --color-bg: #f3f5f4;
+  --color-surface: #ffffff;
+  --color-surface-muted: #eef2f0;
+  --color-border: #e2e8e6;
+
+  --color-text: #1a2e26;
+  --color-text-muted: #5c6f68;
+  --color-text-inverse: #ffffff;
+
+  --color-success: #006d44;
+  --color-warning: #d97706;
+  --color-danger: #dc2626;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 1px 2px rgba(0, 45, 28, 0.06);
+  --shadow-md: 0 4px 12px rgba(0, 45, 28, 0.08);
+  --shadow-lg: 0 12px 32px rgba(0, 45, 28, 0.1);
+
+  --font-sans: 'Noto Sans Arabic', 'Segoe UI', Tahoma, system-ui, sans-serif;
+
+  --space-page-x: 1.25rem;
+  --space-page-y: 1.5rem;
+
+  --color-sidebar: #006d44;
+  --color-sidebar-active: rgba(255, 255, 255, 0.18);
+  --sidebar-width: 4.75rem;
+  --sidebar-width-expanded: 15rem;
+}
